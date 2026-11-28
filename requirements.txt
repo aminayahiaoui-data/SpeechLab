@@ -1,0 +1,8 @@
+streamlit
+librosa
+matplotlib
+numpy
+soundfile
+transformers
+torch
+jiwer
